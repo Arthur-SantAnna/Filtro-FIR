@@ -36,9 +36,6 @@ function y = fir_circular(x, h)
 %
 %   Saidas:
 %       y - Vetor de amostras do sinal filtrado na saida (mesma dimensao de x) [amplitude]
-%
-%   Autor/Disciplina:
-%       Processamento Digital de Sinais (SENAI CIMATEC) - Pratica 3 (2026)
 
 %% 1. Validacao e Preparacao das Dimensoes
 if isempty(h)

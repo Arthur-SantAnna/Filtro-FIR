@@ -24,8 +24,6 @@ function resultado_C = etapa_C_quant_coef()
 %       resultado_C - Estrutura contendo os vetores quantizados, erros,
 %                     avaliacoes da mascara e tabelas geradas na Etapa C.
 %
-%   Disciplina: Processamento Digital de Sinais (SENAI CIMATEC)
-%   Professor:  Elio Pithon Sarno Filho
 
 %% 1. Configuracao de Caminhos e Carregamento das Especificacoes e Coeficientes
 dir_script = fileparts(mfilename('fullpath'));

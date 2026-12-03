@@ -26,8 +26,6 @@ function resultado_E = etapa_E_ponto_fixo()
 %       resultado_E - Estrutura (struct) contendo todos os parametros, metricas,
 %                     exemplos numericos e a tabela gerada na Etapa E.
 %
-%   Autor/Disciplina:
-%       Processamento Digital de Sinais (SENAI CIMATEC) - Pratica 3
 
 %% 1. Carregamento das Especificacoes e Configuracao de Caminhos
 dir_script = fileparts(mfilename('fullpath')); % Diretorio do script atual

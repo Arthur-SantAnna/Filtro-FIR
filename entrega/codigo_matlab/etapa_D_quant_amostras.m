@@ -24,8 +24,6 @@ function resultado_D = etapa_D_quant_amostras()
 %       resultado_D - Estrutura contendo os sinais, erros, potencias e SNRs
 %                     dos Casos 1 e 2, alem da tabela comparativa.
 %
-%   Autor/Disciplina:
-%       Processamento Digital de Sinais (SENAI CIMATEC) - Pratica 3
 
 %% 1. Carregamento das Especificacoes e dos Coeficientes Originais
 dir_script = fileparts(mfilename('fullpath'));

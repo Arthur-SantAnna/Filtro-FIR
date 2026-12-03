@@ -24,8 +24,6 @@ function resultado_A2 = etapa_A2_equiripple()
 %       resultado_A2 - Estrutura contendo os coeficientes, avaliacoes e
 %                      tabela comparativa entre Janelamento e Equiripple.
 %
-%   Autor/Disciplina:
-%       Processamento Digital de Sinais (SENAI CIMATEC) - Pratica 3
 
 %% 1. Carregamento das Especificacoes e Configuracao de Caminhos
 dir_script = fileparts(mfilename('fullpath')); % Diretorio do script atual
@@ -179,27 +177,27 @@ Resultado = [
     ];
 
 Janelamento = [
-     sprintf("%d", N_janelamento);
-     sprintf("%d", ordem_janelamento);
-     sprintf("%.6f", aval_jan.desvio_pass_max_dB);
-     sprintf("%.4f", aval_jan.aten_stop_min_dB);
-     sprintf("%.6f", aval_jan.ganho_dc_dB);
-     sprintf("%.6f", soma_jan);
-     sprintf("%.1f", atraso_jan_amostras);
-     sprintf("%.4f", atraso_jan_ms);
-     str_atende_jan
+    sprintf("%d", N_janelamento);
+    sprintf("%d", ordem_janelamento);
+    sprintf("%.6f", aval_jan.desvio_pass_max_dB);
+    sprintf("%.4f", aval_jan.aten_stop_min_dB);
+    sprintf("%.6f", aval_jan.ganho_dc_dB);
+    sprintf("%.6f", soma_jan);
+    sprintf("%.1f", atraso_jan_amostras);
+    sprintf("%.4f", atraso_jan_ms);
+    str_atende_jan
     ];
 
 Equiripple = [
-     sprintf("%d", N_equiripple);
-     sprintf("%d", ordem_equiripple);
-     sprintf("%.6f", aval_eq.desvio_pass_max_dB);
-     sprintf("%.4f", aval_eq.aten_stop_min_dB);
-     sprintf("%.6f", aval_eq.ganho_dc_dB);
-     sprintf("%.6f", soma_eq);
-     sprintf("%.1f", atraso_eq_amostras);
-     sprintf("%.4f", atraso_eq_ms);
-     str_atende_eq
+    sprintf("%d", N_equiripple);
+    sprintf("%d", ordem_equiripple);
+    sprintf("%.6f", aval_eq.desvio_pass_max_dB);
+    sprintf("%.4f", aval_eq.aten_stop_min_dB);
+    sprintf("%.6f", aval_eq.ganho_dc_dB);
+    sprintf("%.6f", soma_eq);
+    sprintf("%.1f", atraso_eq_amostras);
+    sprintf("%.4f", atraso_eq_ms);
+    str_atende_eq
     ];
 
 tab_comp = table(Resultado, Janelamento, Equiripple);
@@ -236,10 +234,10 @@ ylabel('Magnitude [dB]');
 xlim([0, Fs/2]);
 ylim([-100, 5]);
 legend({sprintf('Janelamento Hamming (N = %d, M = %d)', N_janelamento, ordem_janelamento), ...
-        sprintf('Equiripple Ordem Mínima (N = %d, M = %d)', N_equiripple, ordem_equiripple), ...
-        sprintf('Limite passante (\\pm%.1f dB até %d Hz)', tol_pass_dB, Fpass), ...
-        sprintf('Limite rejeição (-%d dB a partir de %d Hz)', round(aten_stop_dB), Fstop)}, ...
-        'Location', 'southwest');
+    sprintf('Equiripple Ordem Mínima (N = %d, M = %d)', N_equiripple, ordem_equiripple), ...
+    sprintf('Limite passante (\\pm%.1f dB até %d Hz)', tol_pass_dB, Fpass), ...
+    sprintf('Limite rejeição (-%d dB a partir de %d Hz)', round(aten_stop_dB), Fstop)}, ...
+    'Location', 'southwest');
 
 % --- Painel 2 (Inferior esquerdo): Ampliacao na Banda Passante ---
 nexttile;

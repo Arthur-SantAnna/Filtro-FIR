@@ -24,8 +24,6 @@ function resultado_B = etapa_B_validacao()
 %   Saidas:
 %       resultado_B - Estrutura com os vetores, ganhos e erros maximos da Etapa B
 %
-%   Autor/Disciplina:
-%       Processamento Digital de Sinais (SENAI CIMATEC) - Pratica 3 (2026)
 
 %% 1. Configuracao de Caminhos e Carregamento dos Coeficientes da Etapa A
 dir_script = fileparts(mfilename('fullpath'));

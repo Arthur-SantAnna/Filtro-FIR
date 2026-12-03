@@ -445,15 +445,20 @@ Filtro-FIR/
 
 ---
 
-### Fase 9 — Revisão Final e Empacotamento da Entrega
+### Fase 9 — Revisão Final e Empacotamento da Entrega [CONCLUÍDA]
 - [x] Criar apresentação de slides 100% editável diretamente no Google Apresentações via `gslides` CLI (13 slides enxutos focados nos resultados e com os 8 gráficos científicos de `figures/*.png` em destaque, além de tabelas e notas do apresentador nativos) e exportar cópia `.pptx` para `slides/Apresentacao_Pratica3_Filtro_FIR.pptx`.
-- [ ] Auditar o relatório (`report/main.tex` / PDF) e a apresentação de slides editável (`slides/Apresentacao_Pratica3_Filtro_FIR.pptx`) quanto à fidelidade numérica contra `results/`, linguagem alinhada às aulas (`docs/Aula_12.pdf`–`Aula_17.pdf`), referências técnicas e clareza visual.
-- [ ] Montar pasta `entrega/` contendo:
+- [x] Auditar o relatório (`report/main.tex` / PDF) e a apresentação de slides editável (`slides/Apresentacao_Pratica3_Filtro_FIR.pptx`) quanto à fidelidade numérica contra `results/`, linguagem alinhada às aulas (`docs/Aula_12.pdf`–`Aula_18.pdf`), referências técnicas e clareza visual.
+- [x] Montar pasta `entrega/` contendo:
   - Relatório final em PDF (`Relatorio_Pratica3_Filtro_FIR.pdf`).
   - Apresentação de slides totalmente editável (`Apresentacao_Pratica3_Filtro_FIR.pptx`).
   - Todos os scripts `.m` necessários (`main.m`, `config_specs.m`, `fir_circular.m`, `etapa_*.m`, `utils/*.m`), devidamente comentados com variáveis e unidades explícitas.
   - Arquivos `.mat` (`coeficientes_FIR.mat`, `coeficientes_equiripple.mat`).
-- [ ] Testar a reprodução limpa dentro da própria pasta `entrega/` (abrir MATLAB nela e rodar `main.m` do zero) garantindo que tudo execute sem erros ou caminhos quebrados.
+- [x] Testar a reprodução limpa dentro da própria pasta `entrega/` (abrir MATLAB nela e rodar `main.m` do zero) garantindo que tudo execute sem erros ou caminhos quebrados.
+
+> **Encerramento da Fase 9 e Validação do Pacote `entrega/` (02/12/2026) — CONCLUÍDA:**
+> - **Auditoria de fidelidade:** 72/72 macros `\Metrica...` de `report/main.tex` sincronizadas com `results/metricas_relatorio.tex` (zero divergências); tabelas CSV conferidas integralmente; `report/main.pdf` íntegro com **19 páginas** (`2.971.190 bytes`); 11 scripts `.m` comentados em PT-BR com variáveis e unidades explícitas; apresentação `slides/Apresentacao_Pratica3_Filtro_FIR.pptx` preservada intacta (**13 slides**, `3.401.266 bytes`; observação menor: Slide 13 lista Aulas 12–17, sem citar a Aula 18).
+> - **Reprodução limpa em `entrega/`:** `matlab -batch "cd('entrega'); run('main.m')"` executado em `30,80 s` (código `0`, `29/29` artefatos `[OK]`, `diff` nulo frente a `results/metricas_relatorio.tex`).
+> - **Limpeza pós-teste:** Pastas temporárias `entrega/results/` e `entrega/figures/` removidas; pacote final validado com **15 arquivos** (13 na raiz + 2 em `entrega/utils/`), **0 arquivos `.tex`** e pronto para submissão em **02/12/2026**.
 
 > **Registro da Apresentação de Slides (Fase 9 — Parcial, Revisada para Foco em Resultados):**
 > - **`PRESENTATION_ID`:** `1jgJ13fx_Wa6nsiORit5Th3BtASF6rdM6Ue8NGcIgLfY` *(cópia de segurança v1: `1nBLqtcAPUeI9TcxevG3WM8nur2TtpLl2y2hw2VHm0VI`)*
